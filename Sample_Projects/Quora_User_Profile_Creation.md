@@ -57,7 +57,7 @@ This section describes how to add employment, education, and location details on
    | End Year              | Select the end year from the drop-down list.         |
    | I currently work here | Select this check box if you are currently employed. |
 
-   ![Edit Credentials](assets/images/edit_credentials.png)
+   ![Edit Credentials](../Assets/Images/edit_credentials.png)
 
 3. Select **Save** to save the employment details.
 
@@ -74,7 +74,7 @@ This section describes how to add employment, education, and location details on
    | Degree Type     | Enter the degree type, such as full-time, part-time, or distance education. |
    | Graduation Year | Select the graduation year from the drop-down list.                         |
 
-   ![Education Details](assets/images/edit_credentials_school.png)
+   ![Education Details](../Assets/Images/edit_credentials_school.png)
 
 3. Select **Save** to save the education details.
 
@@ -93,10 +93,10 @@ This section describes how to add employment, education, and location details on
    > [!NOTE]
    > The Start Year and End Year indicate the period of residence in a particular location.
 
-   ![Location Details](assets/images/edit_credentials_location.png)
+   ![Location Details](../Assets/Images/edit_credentials_location.png)
 
 3. Select **Save** to save the location details.
 
    Once these details are added, the following cover page displays:
 
-   ![Profile Updated](assets/images/updated_profile.png)
+   ![Profile Updated](../Assets/Images/updated_profile.png)

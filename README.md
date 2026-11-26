@@ -27,7 +27,7 @@ My experience spans:
 
 ## Portfolio
 
-This repository contains a brief overview of my work across **[Technical Documentation](#️-technical-documentation), [Docs-as-Code](#️-docs-as-code), and [Business Analysis](#-business-analysis)**.
+This repository contains a brief overview of my work across **[Technical Documentation](#-technical-documentation), [Docs-as-Code](#-docs-as-code), and [Business Analysis](#-business-analysis)**.
 
 ### ✍️ Technical Documentation
 
@@ -59,8 +59,8 @@ Technologies and practices include:
 
 See the following sample guides:
 - <a href="https://dhanashekar-raja.github.io/sentinel-data-protection/" target="_blank">Sentinel Data Protection Documentation</a>
-- <a href="https://github.com/dhanashekar-raja/DR_Portfolio/blob/main/Google_Pay_India_Workflow_Overview.md" target="_blank">Google Pay India Product Workflow</a>
-- <a href="https://github.com/dhanashekar-raja/DR_Portfolio/blob/main/Quora_User_Profile_Creation.md" target="_blank">Quora User Profile Creation</a> 
+- <a href="Sample_Projects/Google_Pay_India_Workflow_Overview.md">Google Pay India Product Workflow</a>
+- <a href="Sample_Projects/Quora_User_Profile_Creation.md">Quora User Profile Creation</a>
 
 ---
 
@@ -199,7 +199,7 @@ Supported telecommunications engineering and field-installation teams through te
 
 ## Connect
 
-* **Portfolio:** <a href="https://dhanashekar-raja.github.io/" target="_blank">dhanashekar-raja-portfolio</a>
+* **Portfolio repository:** <a href="https://github.com/dhanashekar-raja/DR_Portfolio" target="_blank">DR_Portfolio on GitHub</a>
 * **LinkedIn:** <a href="https://www.linkedin.com/in/dhanashekar-raja-67a89481/" target="_blank">linkedin.com/in/dhanashekar-raja</a>
 * **GitHub:** <a href="https://github.com/dhanashekar-raja/DR_Portfolio" target="_blank">dhanashekar-raja-github</a>
 

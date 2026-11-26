@@ -15,4 +15,4 @@ Here's a more detailed explanation:
 * This term is often used in tracking information for packages or in travel announcements.
 
 > [!Tip]
-> For the complete PDF, refer to [En-route to Canada](Sample_Projects/MadCap_Flare/En_Route_to_Canada.pdf)
+> For the complete PDF, refer to [En-route to Canada](En_Route_to_Canada.pdf)
